@@ -1,0 +1,87 @@
+{
+  "login": "smj73053-glitch",
+  "name": "smj73053-glitch",
+  "bio": "TypeScript developer. Working on Farmdesk right now.",
+  "location": "Maharashtra, India",
+  "website": "",
+  "followers": 2,
+  "repos": 1,
+  "stars": 2,
+  "contributions_year": 11,
+  "pull_requests": null,
+  "current_streak": 1,
+  "best_streak": 2,
+  "languages": [
+    [
+      "TypeScript",
+      "#3178c6"
+    ],
+    [
+      "PLpgSQL",
+      "#8b949e"
+    ],
+    [
+      "JavaScript",
+      "#f1e05a"
+    ],
+    [
+      "CSS",
+      "#563d7c"
+    ],
+    [
+      "HTML",
+      "#e34c26"
+    ]
+  ],
+  "commits": [
+    {
+      "repo": "Farmdesk",
+      "message": "Simplify sitemap for Google indexing"
+    },
+    {
+      "repo": "Farmdesk",
+      "message": "Add sitemap and robots.txt for SEO"
+    },
+    {
+      "repo": "Farmdesk",
+      "message": "Add Google Search Console verification"
+    },
+    {
+      "repo": "Farmdesk",
+      "message": "Trigger rebuild with correct Supabase URL"
+    },
+    {
+      "repo": "Farmdesk",
+      "message": "Trigger Cloudflare deployment"
+    },
+    {
+      "repo": "Farmdesk",
+      "message": "Fix formatting in README.md"
+    },
+    {
+      "repo": "Farmdesk",
+      "message": "Initial FarmDesk upload"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Farmdesk",
+      "description": "Mobile-first agricultural intelligence PWA for Indian farmers (Maharashtra focus) \u2014 real farm records, live weather, mandi prices, and an explainable crop-suitability engine. React + TypeScript + Supabase.",
+      "language": "TypeScript",
+      "color": "#3178c6",
+      "stars": 2,
+      "forks": 0
+    }
+  ],
+  "weather": {
+    "city": "Pune",
+    "temp": 32,
+    "kind": "clear",
+    "label": "Clear",
+    "is_day": true,
+    "timezone": "Asia/Kolkata"
+  },
+  "today": "2026-12-11",
+  "weeks": 26,
+  "calendar_days": 370
+}

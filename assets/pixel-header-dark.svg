@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="44" viewBox="0 0 880 44" role="img" aria-label="Projects"><title>Projects</title><style>
+.cloud{animation:drift linear infinite}
+@keyframes drift{from{transform:translateX(-14px)}to{transform:translateX(48px)}}
+.scroll{animation:scroll 16s linear infinite}
+@keyframes scroll{to{transform:translateY(var(--h,0px))}}
+.flicker{animation:fl 3.2s ease-in-out infinite}
+@keyframes fl{50%{opacity:.15}}
+.tw{animation:tw 2.4s ease-in-out infinite}
+@keyframes tw{50%{opacity:.2}}
+.rain{animation:rain 1.2s linear infinite}
+@keyframes rain{to{transform:translateY(36px)}}
+.snow{animation:snow 4s linear infinite}
+@keyframes snow{to{transform:translate(4px,37px)}}
+.steam{animation:steam 2.6s ease-out infinite}
+@keyframes steam{from{transform:translateY(0);opacity:.5}to{transform:translateY(-7px);opacity:0}}
+.sway{transform-origin:31px 76px;animation:sway 5s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(2deg)}}
+.breathe{transform-origin:160px 94px;animation:br 3.8s ease-in-out infinite}
+@keyframes br{50%{transform:scaleY(1.07)}}
+.tail{transform-origin:150px 97px;animation:tail 2.8s ease-in-out infinite}
+@keyframes tail{50%{transform:rotate(-14deg)}}
+.zzz{animation:zzz 3s ease-out infinite}
+@keyframes zzz{from{transform:translate(0,0);opacity:0}30%{opacity:1}to{transform:translate(4px,-8px);opacity:0}}
+.bob{animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-3px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style><text x="2" y="30" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700"><tspan fill="#4ade80">&gt;</tspan><tspan fill="#f0f6fc"> Projects</tspan></text><rect x="0" y="39" width="64" height="3" fill="#4ade80"/><rect x="76" y="40" width="804" height="1" fill="#262c36"/></svg>
