@@ -27,6 +27,9 @@
 <a href="https://github.com/smj73053-glitch/Farmdesk"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/smj73053-glitch/smj73053-glitch/main/assets/pixel-card-0-light.svg?v=20261211" />
   <img src="https://raw.githubusercontent.com/smj73053-glitch/smj73053-glitch/main/assets/pixel-card-0-dark.svg?v=20261211" width="49%" alt="Farmdesk: Mobile-first agricultural intelligence PWA for Indian farmers (Maharashtra focus" />
+</picture></a> <a href="https://github.com/smj73053-glitch/smj73053-glitch"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/smj73053-glitch/smj73053-glitch/main/assets/pixel-card-1-light.svg?v=20261211" />
+  <img src="https://raw.githubusercontent.com/smj73053-glitch/smj73053-glitch/main/assets/pixel-card-1-dark.svg?v=20261211" width="49%" alt="smj73053-glitch: No description yet." />
 </picture></a>
 
 <picture>

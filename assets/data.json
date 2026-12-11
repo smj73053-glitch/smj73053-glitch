@@ -5,10 +5,10 @@
   "location": "Maharashtra, India",
   "website": "",
   "followers": 2,
-  "repos": 1,
+  "repos": 2,
   "stars": 2,
-  "contributions_year": 11,
-  "pull_requests": null,
+  "contributions_year": 12,
+  "pull_requests": 0,
   "current_streak": 1,
   "best_streak": 2,
   "languages": [
@@ -19,6 +19,10 @@
     [
       "PLpgSQL",
       "#8b949e"
+    ],
+    [
+      "Python",
+      "#3572A5"
     ],
     [
       "JavaScript",
@@ -35,32 +39,8 @@
   ],
   "commits": [
     {
-      "repo": "Farmdesk",
-      "message": "Simplify sitemap for Google indexing"
-    },
-    {
-      "repo": "Farmdesk",
-      "message": "Add sitemap and robots.txt for SEO"
-    },
-    {
-      "repo": "Farmdesk",
-      "message": "Add Google Search Console verification"
-    },
-    {
-      "repo": "Farmdesk",
-      "message": "Trigger rebuild with correct Supabase URL"
-    },
-    {
-      "repo": "Farmdesk",
-      "message": "Trigger Cloudflare deployment"
-    },
-    {
-      "repo": "Farmdesk",
-      "message": "Fix formatting in README.md"
-    },
-    {
-      "repo": "Farmdesk",
-      "message": "Initial FarmDesk upload"
+      "repo": "smj73053-glitch",
+      "message": "feat: self-hosted Pixel Studio profile"
     }
   ],
   "projects": [
@@ -70,6 +50,14 @@
       "language": "TypeScript",
       "color": "#3178c6",
       "stars": 2,
+      "forks": 0
+    },
+    {
+      "name": "smj73053-glitch",
+      "description": "No description yet.",
+      "language": "Python",
+      "color": "#3572A5",
+      "stars": 0,
       "forks": 0
     }
   ],
