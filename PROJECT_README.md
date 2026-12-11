@@ -117,6 +117,18 @@ gh workflow run update.yml -R <username>/<username>
 # or visit: https://github.com/<username>/<username>/actions/workflows/update.yml
 ```
 
+### Instant Update on Push to Other Repos
+
+Want your profile to refresh **immediately** when you push to Farmdesk (or any repo)?
+
+1. **Create a PAT** with `repo` scope: https://github.com/settings/tokens/new
+2. **Add it as a secret** named `PROFILE_UPDATE_TOKEN` in the **other repo** (e.g., Farmdesk) → Settings → Secrets → Actions
+3. **Copy** `.github/workflows/trigger-profile-update.yml` from this repo to the other repo as `.github/workflows/update-profile.yml`
+
+Now every push to `main`/`master` in Farmdesk triggers your profile rebuild instantly.
+
+The profile workflow listens for `repository_dispatch` events of type `refresh-profile`.
+
 ## Customize
 
 Edit `config.json`:
@@ -147,7 +159,9 @@ Edit `config.json`:
 
 ```
 .
-├── .github/workflows/update.yml   # Daily generation workflow
+├── .github/workflows/
+│   ├── update.yml                 # Daily generation workflow
+│   └── trigger-profile-update.yml # Template: copy to OTHER repos for instant updates
 ├── assets/                        # Generated SVGs + data.json (committed)
 │   ├── pixel-room-dark.svg
 │   ├── pixel-room-light.svg
