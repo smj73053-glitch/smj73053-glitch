@@ -5,9 +5,9 @@
   "location": "Maharashtra, India",
   "website": "",
   "followers": 2,
-  "repos": 2,
-  "stars": 2,
-  "contributions_year": 12,
+  "repos": 3,
+  "stars": 3,
+  "contributions_year": 16,
   "pull_requests": 0,
   "current_streak": 1,
   "best_streak": 2,
@@ -17,16 +17,16 @@
       "#3178c6"
     ],
     [
+      "JavaScript",
+      "#f1e05a"
+    ],
+    [
       "PLpgSQL",
       "#8b949e"
     ],
     [
       "Python",
       "#3572A5"
-    ],
-    [
-      "JavaScript",
-      "#f1e05a"
     ],
     [
       "CSS",
@@ -39,8 +39,24 @@
   ],
   "commits": [
     {
-      "repo": "smj73053-glitch",
-      "message": "feat: self-hosted Pixel Studio profile"
+      "repo": "sluice",
+      "message": "Clean: remove all test artifacts, keep only so"
+    },
+    {
+      "repo": "sluice",
+      "message": "Fix security scan to ignore test fixtures and "
+    },
+    {
+      "repo": "sluice",
+      "message": "Add LICENSE, CI workflow, README badges"
+    },
+    {
+      "repo": "sluice",
+      "message": "Rewrite README: remove em-dashes, more human t"
+    },
+    {
+      "repo": "sluice",
+      "message": "Sluice 1.0.0 - Provenance-aware capability fir"
     }
   ],
   "projects": [
@@ -50,6 +66,14 @@
       "language": "TypeScript",
       "color": "#3178c6",
       "stars": 2,
+      "forks": 0
+    },
+    {
+      "name": "sluice",
+      "description": "Provenance-aware capability firewall for MCP tool calls. Deny-by-default leases, taint tracking, approval gates, hash-chained audit. Zero runtime deps.",
+      "language": "JavaScript",
+      "color": "#f1e05a",
+      "stars": 1,
       "forks": 0
     },
     {
@@ -63,13 +87,13 @@
   ],
   "weather": {
     "city": "Pune",
-    "temp": 32,
+    "temp": 23,
     "kind": "clear",
     "label": "Clear",
-    "is_day": true,
+    "is_day": false,
     "timezone": "Asia/Kolkata"
   },
-  "today": "2026-12-11",
+  "today": "2026-12-12",
   "weeks": 26,
-  "calendar_days": 370
+  "calendar_days": 371
 }
