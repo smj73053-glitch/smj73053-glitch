@@ -5,11 +5,11 @@
   "location": "Maharashtra, India",
   "website": "",
   "followers": 2,
-  "repos": 3,
-  "stars": 3,
-  "contributions_year": 16,
+  "repos": 4,
+  "stars": 4,
+  "contributions_year": 18,
   "pull_requests": 0,
-  "current_streak": 0,
+  "current_streak": 1,
   "best_streak": 2,
   "languages": [
     [
@@ -21,10 +21,6 @@
       "#f1e05a"
     ],
     [
-      "PLpgSQL",
-      "#8b949e"
-    ],
-    [
       "Python",
       "#3572A5"
     ],
@@ -33,30 +29,58 @@
       "#563d7c"
     ],
     [
+      "PLpgSQL",
+      "#8b949e"
+    ],
+    [
       "HTML",
       "#e34c26"
+    ],
+    [
+      "C",
+      "#555555"
+    ],
+    [
+      "Dockerfile",
+      "#384d54"
+    ],
+    [
+      "Shell",
+      "#89e051"
     ]
   ],
   "commits": [
     {
-      "repo": "sluice",
-      "message": "Clean: remove all test artifacts, keep only so"
+      "repo": "assay",
+      "message": "Add CODE_OF_CONDUCT, CONTRIBUTING, LICENSE, an"
     },
     {
-      "repo": "sluice",
-      "message": "Fix security scan to ignore test fixtures and "
+      "repo": "assay",
+      "message": "Fix CI: install devDependencies for TypeScript"
     },
     {
-      "repo": "sluice",
-      "message": "Add LICENSE, CI workflow, README badges"
+      "repo": "assay",
+      "message": "Add production hardening: Docker, CI, metrics,"
     },
     {
-      "repo": "sluice",
-      "message": "Rewrite README: remove em-dashes, more human t"
+      "repo": "assay",
+      "message": "Remove deleted screenshots from GitHub and fix"
     },
     {
-      "repo": "sluice",
-      "message": "Sluice 1.0.0 - Provenance-aware capability fir"
+      "repo": "assay",
+      "message": "Add PNG/JPG screenshots and update README imag"
+    },
+    {
+      "repo": "assay",
+      "message": "Embed screenshots in README"
+    },
+    {
+      "repo": "assay",
+      "message": "Fix screenshot SVG bugs and align with design "
+    },
+    {
+      "repo": "assay",
+      "message": "Initial release: Assay v1.0.0 \u2014 behavioral rel"
     }
   ],
   "projects": [
@@ -77,6 +101,14 @@
       "forks": 0
     },
     {
+      "name": "assay",
+      "description": "Assay v1.0.0 \u2014 self-hosted behavioral release review laboratory for package install/build/import hooks. Screenshots in README.",
+      "language": "TypeScript",
+      "color": "#3178c6",
+      "stars": 1,
+      "forks": 0
+    },
+    {
       "name": "smj73053-glitch",
       "description": "No description yet.",
       "language": "Python",
@@ -87,13 +119,13 @@
   ],
   "weather": {
     "city": "Pune",
-    "temp": 26,
+    "temp": 32,
     "kind": "cloud",
     "label": "Overcast",
-    "is_day": false,
+    "is_day": true,
     "timezone": "Asia/Kolkata"
   },
-  "today": "2026-12-16",
+  "today": "2026-12-17",
   "weeks": 26,
-  "calendar_days": 368
+  "calendar_days": 369
 }
