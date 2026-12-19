@@ -7,9 +7,9 @@
   "followers": 2,
   "repos": 4,
   "stars": 4,
-  "contributions_year": 18,
-  "pull_requests": 0,
-  "current_streak": 1,
+  "contributions_year": 19,
+  "pull_requests": 1,
+  "current_streak": 2,
   "best_streak": 2,
   "languages": [
     [
@@ -93,18 +93,18 @@
       "forks": 0
     },
     {
-      "name": "sluice",
-      "description": "Provenance-aware capability firewall for MCP tool calls. Deny-by-default leases, taint tracking, approval gates, hash-chained audit. Zero runtime deps.",
-      "language": "JavaScript",
-      "color": "#f1e05a",
-      "stars": 1,
-      "forks": 0
-    },
-    {
       "name": "assay",
       "description": "Assay v1.0.0 \u2014 self-hosted behavioral release review laboratory for package install/build/import hooks. Screenshots in README.",
       "language": "TypeScript",
       "color": "#3178c6",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "sluice",
+      "description": "Provenance-aware capability firewall for MCP tool calls. Deny-by-default leases, taint tracking, approval gates, hash-chained audit. Zero runtime deps.",
+      "language": "JavaScript",
+      "color": "#f1e05a",
       "stars": 1,
       "forks": 0
     },
@@ -125,7 +125,7 @@
     "is_day": true,
     "timezone": "Asia/Kolkata"
   },
-  "today": "2026-12-18",
+  "today": "2026-12-19",
   "weeks": 26,
-  "calendar_days": 370
+  "calendar_days": 371
 }
