@@ -125,7 +125,7 @@
     "is_day": true,
     "timezone": "Asia/Kolkata"
   },
-  "today": "2026-12-20",
+  "today": "2026-12-21",
   "weeks": 26,
-  "calendar_days": 365
+  "calendar_days": 366
 }
