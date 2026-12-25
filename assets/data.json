@@ -119,13 +119,13 @@
   ],
   "weather": {
     "city": "Pune",
-    "temp": 31,
-    "kind": "clear",
-    "label": "Clear",
+    "temp": 30,
+    "kind": "cloud",
+    "label": "Overcast",
     "is_day": true,
     "timezone": "Asia/Kolkata"
   },
-  "today": "2026-12-24",
+  "today": "2026-12-25",
   "weeks": 26,
-  "calendar_days": 369
+  "calendar_days": 370
 }
